@@ -89,12 +89,22 @@ Automations may periodically search the web for new public JuiceFS mentions. Use
 - `"JuiceFS" training -site:juicefs.com`
 - `"JuiceFS" benchmark -site:juicefs.com`
 - `"JuiceFS" site:youtube.com`
-- `"JuiceFS" site:x.com`
 - `"JuiceFS" site:linkedin.com`
 - `"JuiceFS" site:arxiv.org`
 - `"JuiceFS" site:github.com`
 
 Automation output should be treated as candidates, not as final catalog entries. Before editing `README.md`, verify each candidate, remove duplicates, and discard low-signal matches. If a candidate is useful but incomplete, prefer adding it only after the missing date, source, or JuiceFS relevance can be confirmed.
+
+### X monitoring
+
+Run an X-specific web search every week. Search at least the last 60 days so successive runs overlap and can pick up posts indexed late. For a historical backfill, search in month-sized windows from the beginning of the known gap. Revisit any prior gaps when a better source becomes available.
+
+Exclude posts authored by `@suavesu` and `@JuicedataInc`, regardless of handle capitalization. Use `-from:suavesu -from:JuicedataInc` in X search and check the original author's handle before adding an entry. Substantive posts by other authors can still qualify if they mention either account.
+
+1. Use [X Advanced Search](https://help.x.com/en/using-x/x-advanced-search) and the Latest tab when a signed-in session is available. Try `JuiceFS`, `#JuiceFS`, `@JuicedataInc`, and `"juicefs.com"` with `since:YYYY-MM-DD until:YYYY-MM-DD`. Check replies and quote posts with substantive context. Search the accounts of known users and maintainers and follow relevant replies and quotes linked by the project account.
+2. When X search is unavailable, search both `site:x.com` and `site:twitter.com` for the product name, hashtag, and handle. Also search without a site filter, pairing JuiceFS with recent adopter, project, and author names from the catalog. Follow post permalinks in articles, GitHub discussions, and public embeds. Search indexes and third-party mirrors can supply leads and may miss posts or show stale results.
+3. For a candidate with a status URL, verify the author, publication date, and JuiceFS context on the original X post. Check its public HTML if the web reader shows a blank page. Defer candidates supported only by a search snippet, mirror, or an HTTP success code without readable content. Normalize verified links to the canonical `https://x.com/ACCOUNT/status/POST_ID` and deduplicate across URL variants by numeric post ID and across catalog sections by topic.
+4. Report the date range searched, sources that returned readable results, access or verification failures, and verified additions. Record confirmed empty results as such only for the source and dates actually checked. Mark X coverage as limited when only indexed or indirect sources were available.
 
 ## Commit Hygiene
 

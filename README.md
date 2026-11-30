@@ -112,6 +112,14 @@ Below content may be in different languages, you could auto translate by Chrome 
 
 # Mentions in social media
 
+- Nov 2026, 어둠사자 mentioned JuiceFS on X: [신뢰성이 낮은 스토리지, 그래도 사용해야 한다면? JuiceFS 고려하기](https://x.com/gnh1201/status/2126970168844894668). The post introduces JuiceFS as an option for improving home-server storage reliability.
+- Nov 2026, Harry Hsu mentioned JuiceFS on X: [a shared filesystem for an agent platform](https://x.com/harryhsu88/status/2124670700053209261). He describes using JuiceFS as the shared filesystem alongside independent agent runtimes, sandboxes, and users' own computers.
+- Nov 2026, Yoshihiro Nishikawa mentioned JuiceFS on X: [building a Samba file server on Sakura Cloud](https://x.com/menkatsukiroku/status/2123700903144493281). He describes pairing JuiceFS with Redis and low-cost S3-compatible object storage.
+- Nov 2026, FanXing mentioned JuiceFS on X: [benchmarking Bowl Storage with JuiceFS bench](https://x.com/fanxing321/status/2121857576661094446). The post shares benchmark results from an Alibaba Cloud private network and explains how Bowl Storage isolates metadata in Pebble.
+- Nov 2026, Tencent AI mentioned JuiceFS on X: [CubeSandbox v0.8.0 storage changes](https://x.com/TencentAI_News/status/2121134891668742177). The release post introduces a JuiceFS copy-on-write preview and cross-node resume for JuiceFS-backed clusters.
+- Nov 2026, Big Head mentioned JuiceFS on X: [metadata performance for agent workloads](https://x.com/bighead_datou/status/2117841233317892293). The post explains why small-file operations in workloads like `git checkout` and `npm install` make the metadata engine important.
+- Oct 2026, Yifan Xu mentioned JuiceFS on X: [how JuiceFS and FUSE informed LayerFS](https://x.com/yifanxu_ephai/status/2111222826816659624). He describes studying both as a turning point in choosing the project's technical direction.
+- Oct 2026, slime mentioned JuiceFS on X: [shared storage for reinforcement learning with Straw](https://x.com/slime_framework/status/2108396675949842442). The project identifies JuiceFS as Straw's supported shared filesystem for durable rollout queues and tensor storage.
 - Mar 2026, Sandbox0.ai mentioned JuiceFS on X: [persistent storage for sandbox sessions](https://x.com/Sandbox0AI/status/2033181466524631404). Sandbox0 says it uses JuiceFS so sandbox files can survive restarts and support checkpoints, forks, and long-lived sessions.
 - Mar 2026, gerred mentioned JuiceFS on X: [portable volume mounts for agent sandboxes](https://x.com/devgerred/status/2030344019775979883). The reply names JuiceFS alongside CSI providers, Kubernetes persistent volumes, MicroVM developers, and FUSE for multi-read-write volume workflows.
 - Feb 2026, Viga mentioned JuiceFS on X: [building a Drive integration with SandAgent](https://x.com/caedman_lan/status/2026469828761104838). The post describes exploring JuiceFS and SandAgent so LLM chats can interact with files more smoothly.
