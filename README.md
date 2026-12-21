@@ -122,7 +122,10 @@ Below content may be in different languages, you could auto translate by Chrome 
 
 # Mentions in social media
 
+- Dec 2026, NAVER D2 mentioned JuiceFS on X: [choosing HBase WAL storage on Kubernetes](https://x.com/naver_d2/status/2130581487884071014). The post describes AIDA's evaluation of storage options and decision to keep HFiles on JuiceFS and write-ahead logs on a small dedicated HDFS cluster.
+- Dec 2026, Quadrillion mentioned JuiceFS on X: [Building Qualia Cloud](https://x.com/quadrillionlabs/status/2129270239208861811). The team describes storing shared AI-agent workspaces on JuiceFS and sharding them across volumes as usage grew.
 - Dec 2026, NAVER D2 mentioned JuiceFS on X: [JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기](https://x.com/naver_d2/status/2128408649622249654). The post shares how GPU nodes warm their caches by fetching blocks from one another, reducing repeated downloads from object storage.
+- Dec 2026, maharshi mentioned JuiceFS on X: [internals of flashpack](https://x.com/maharshii/status/2128180685244715267). The article explains how fal's FlashPack overlaps parallel reads from JuiceFS with GPU transfers to accelerate cold model-weight loading on H100 GPUs.
 - Nov 2026, 어둠사자 mentioned JuiceFS on X: [신뢰성이 낮은 스토리지, 그래도 사용해야 한다면? JuiceFS 고려하기](https://x.com/gnh1201/status/2126970168844894668). The post introduces JuiceFS as an option for improving home-server storage reliability.
 - Nov 2026, Jithin James of Vibrant Labs mentioned JuiceFS on X: [lazy-loading sandbox images on Azure](https://x.com/real_jjmachan/status/2125682957193212138). He describes using JuiceFS with Azure Blob Storage, managed Redis for metadata, and a local NVMe block cache on each node.
 - Nov 2026, Harry Hsu mentioned JuiceFS on X: [a shared filesystem for an agent platform](https://x.com/harryhsu88/status/2124670700053209261). He describes using JuiceFS as the shared filesystem alongside independent agent runtimes, sandboxes, and users' own computers.
